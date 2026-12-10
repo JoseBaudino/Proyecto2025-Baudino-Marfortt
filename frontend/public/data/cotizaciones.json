@@ -6,39 +6,39 @@
     "logo": "rosario",
     "alt": "Logo de la Cámara Arbitral de Cereales de Rosario",
     "url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-    "fecha": "03/12/2026",
+    "fecha": "04/12/2026",
     "precios": [
       {
         "producto": "Trigo",
-        "pesos": 318600,
-        "dolares": 198.01,
+        "pesos": 322400,
+        "dolares": 200,
         "unidad": "t",
         "estimado": false
       },
       {
         "producto": "Maíz",
-        "pesos": 288000,
-        "dolares": 178.99,
+        "pesos": 290000,
+        "dolares": 179.9,
         "unidad": "t",
         "estimado": false
       },
       {
         "producto": "Girasol",
-        "pesos": 716000,
-        "dolares": 445,
+        "pesos": 693160,
+        "dolares": 430,
         "unidad": "t",
-        "estimado": true
+        "estimado": false
       },
       {
         "producto": "Soja",
         "pesos": 575000,
-        "dolares": 357.36,
+        "dolares": 356.7,
         "unidad": "t",
         "estimado": false
       },
       {
         "producto": "Sorgo",
-        "pesos": 297670,
+        "pesos": 298220,
         "dolares": 185,
         "unidad": "t",
         "estimado": true
