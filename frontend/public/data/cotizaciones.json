@@ -6,40 +6,40 @@
     "logo": "rosario",
     "alt": "Logo de la Cámara Arbitral de Cereales de Rosario",
     "url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-    "fecha": "22/12/2026",
+    "fecha": "23/12/2026",
     "precios": [
       {
         "producto": "Trigo",
-        "pesos": 331895,
+        "pesos": 332100,
         "dolares": 205,
         "unidad": "t",
         "estimado": false
       },
       {
         "producto": "Maíz",
-        "pesos": 291400,
-        "dolares": 179.99,
+        "pesos": 291600,
+        "dolares": 180,
         "unidad": "t",
         "estimado": true
       },
       {
         "producto": "Girasol",
-        "pesos": 600000,
-        "dolares": 370.6,
+        "pesos": 607500,
+        "dolares": 375,
         "unidad": "t",
         "estimado": true
       },
       {
         "producto": "Soja",
-        "pesos": 577000,
-        "dolares": 356.39,
+        "pesos": 585000,
+        "dolares": 361.11,
         "unidad": "t",
         "estimado": false
       },
       {
         "producto": "Sorgo",
-        "pesos": 291400,
-        "dolares": 179.99,
+        "pesos": 291600,
+        "dolares": 180,
         "unidad": "t",
         "estimado": true
       }
@@ -52,7 +52,7 @@
     "logo": "cordoba",
     "alt": "Logo de la Bolsa de Cereales de Córdoba",
     "url": "https://www.bccba.org.ar/",
-    "fecha": "23/12/2026",
+    "fecha": "28/12/2026",
     "precios": [
       {
         "producto": "Maní Industria",
